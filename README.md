@@ -122,7 +122,3 @@ If deploying to **Streamlit Community Cloud** or another hosted environment, kee
 - [ ] Support for additional file types (`.docx`, `.txt`, `.csv`)
 
 ---
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
