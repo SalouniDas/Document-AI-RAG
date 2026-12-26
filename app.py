@@ -114,7 +114,7 @@ with st.sidebar:
             placeholder="gsk_...",
             help="Get your 100% free Groq API key at https://console.groq.com/keys"
         )
-        model_name = st.selectbox("Groq Model", ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "mixtral-8x7b-32768"])
+        model_name = st.selectbox("Groq Model", ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "mixtral-8x7b-32768"])
         st.info("💡 **Groq API**: 100% free with massive limits (14,400 req/day). Zero credit card required!")
     
     elif provider == "OpenAI":
